@@ -3,14 +3,17 @@ web: https://progress.opensuse.org/issues
 team: QE Tools
 url: https://progress.opensuse.org/projects/qa/wiki/Tools
 queries:
-  - title: Combined Backlog (dev+infra)
+  - title: Combined Backlog (dev+infra+flow)
     query: query_id=230
     max: 100
-  - title: Dev Backlog
+  - title: Dev Scope Backlog
     query: query_id=754
     max: 50
-  - title: Infra Backlog
+  - title: Infra Scope Backlog
     query: query_id=757
+    max: 50
+  - title: Flow Scope Backlog
+    query: query_id=1293
     max: 50
   - title: Next
     query: query_id=794
@@ -18,11 +21,15 @@ queries:
   - title: Workable Dev Backlog
     query: query_id=1192
     max: 20
-    min: 4
+    min: 1
   - title: Workable Infra Backlog
     query: query_id=1195
     max: 20
-    min: 4
+    min: 1
+  - title: Workable Flow Backlog
+    query: query_id=1299
+    max: 20
+    min: 1
   - title: Exceeding Due Date
     query: query_id=514
     max: 0
