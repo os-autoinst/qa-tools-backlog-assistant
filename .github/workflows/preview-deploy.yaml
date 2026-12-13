@@ -7,8 +7,14 @@ on:
     workflows: ["Backlog Limits Checker Build"]
     types:
       - completed
+
+permissions: {}
 jobs:
   backlogger_preview_deploy:
+    permissions:
+      contents: write
+      actions: read
+      pull-requests: write
     runs-on: ubuntu-latest
     # yamllint disable-line rule:line-length
     if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'

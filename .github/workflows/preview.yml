@@ -11,8 +11,12 @@ on:
       - closed
     branches:
       - "**"
+
+permissions: {}
 jobs:
   backlogger_preview_build:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       # yamllint disable-line rule:line-length
