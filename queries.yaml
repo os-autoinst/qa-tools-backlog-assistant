@@ -75,7 +75,7 @@ queries:
     max: 12
   - title: Closed yesterday
     query: query_id=773
-  - title: Stale PRs (>180 days)
+  - title: Stale PRs needing review (>14 days)
     type: github
     repos:
       - os-autoinst/openQA
@@ -100,5 +100,11 @@ queries:
       - openSUSE/qem-dashboard
       - openSUSE/git-sha-verify
       - openSUSE/autoupdate-perl
-    stale_days: 180
-    max: 20
+    stale_days: 14
+    exclude_drafts: true
+    exclude_labels:
+      - not-ready
+      - do not merge
+      - help wanted
+      - acceptance-tests-needed
+    max: 10
