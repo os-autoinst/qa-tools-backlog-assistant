@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - uses: openSUSE/backlogger@d476cc1256bf6fe06d030e6188165c35e7a41803  # main
+      - uses: openSUSE/backlogger@cbe9a5f98d8c42c833819ecaa226efaad98fead7  # main
         with:
           redmine_api_key: ${{ secrets.REDMINE_API_KEY }}
           webhook_url: ${{ secrets.WEBHOOK_URL }}
