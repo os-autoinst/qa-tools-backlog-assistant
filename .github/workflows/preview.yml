@@ -31,7 +31,7 @@ jobs:
       - name: Run the backlogger action
         if: github.event.action != 'closed'
         # yamllint disable-line rule:line-length
-        uses: openSUSE/backlogger@d476cc1256bf6fe06d030e6188165c35e7a41803  # main
+        uses: openSUSE/backlogger@cbe9a5f98d8c42c833819ecaa226efaad98fead7  # main
         with:
           config: queries-preview.yaml
           redmine_api_key: ${{ secrets.REDMINE_API_KEY }}
