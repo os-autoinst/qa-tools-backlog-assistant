@@ -20,11 +20,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - uses: openSUSE/backlogger@cbe9a5f98d8c42c833819ecaa226efaad98fead7  # main
+      - uses: openSUSE/backlogger@e23b09a1babbc4f58f615208c19fe318ad57e9a5  # main
         with:
           redmine_api_key: ${{ secrets.REDMINE_API_KEY }}
           webhook_url: ${{ secrets.WEBHOOK_URL }}
       - uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445  # v4.9.0
+        if: always()
         with:
           folder: gh-pages
           clean-exclude: pr-preview
